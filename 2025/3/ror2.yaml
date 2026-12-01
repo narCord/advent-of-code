@@ -1,0 +1,416 @@
+Archipelago Version 0.6.5  -  Seed: 14698202367924373489
+
+Filling Algorithm:               balanced
+Players:                         1
+Plando Options:                  bosses
+Game:                            Risk of Rain 2
+Location Count:                  304
+Progression Balancing:           50
+Accessibility:                   Full
+Local Items:                     
+Non-local Items:                 
+Start Inventory:                 
+Start Hints:                     
+Start Location Hints:            
+Excluded Locations:              
+Priority Locations:              
+Item Links:                      
+Plando Items:                    
+Game Mode:                       Explore
+Victory Condition:               Any
+Total Locations:                 40
+Chests per Environment:          12
+Shrines per Environment:         5
+Scavenger per Environment:       0
+Radio Scanners per Environment:  1
+Newts Per Environment:           1
+Total Revives as percentage:     4
+Start with a Revive:             Yes
+Final Stage Death is Win:        No
+Enable DLC - SOTV:               Yes
+Require Stages:                  Yes
+Progressive Stages:              Yes
+Death Link:                      No
+Item Pickup Step:                1
+Shrine use Step:                 0
+Enable Trap Items:               No
+Enable Lunar Item Shuffling:     No
+Item Weights:                    Default
+Use Item Weight Presets:         No
+White Scraps:                    32
+Green Scraps:                    16
+Yellow Scraps:                   1
+Red Scraps:                      4
+Common Items:                    64
+Uncommon Items:                  32
+Legendary Items:                 8
+Boss Items:                      4
+Lunar Items:                     16
+Void Items:                      16
+Equipment:                       32
+Money:                           64
+Lunar Coins:                     20
+1000 Exp:                        40
+Mountain Trap:                   5
+Time Warp Trap:                  20
+Combat Trap:                     20
+Teleport Trap:                   20
+
+
+Starting Items:
+
+Siphoned Forest
+Dio's Best Friend
+
+Locations:
+
+Distant Roost: Chest 1: Abandoned Aqueduct
+Distant Roost: Chest 2: Equipment
+Distant Roost: Chest 3: 1000 Exp
+Distant Roost: Chest 4: Common Item
+Distant Roost: Chest 5: Equipment
+Distant Roost: Chest 6: Equipment
+Distant Roost: Chest 7: 1000 Exp
+Distant Roost: Chest 8: Void Item
+Distant Roost: Chest 9: 1000 Exp
+Distant Roost: Chest 10: Common Item
+Distant Roost: Chest 11: Equipment
+Distant Roost: Chest 12: Legendary Item
+Distant Roost: Shrine 1: Common Item
+Distant Roost: Shrine 2: Money
+Distant Roost: Shrine 3: Common Item
+Distant Roost: Shrine 4: Item Scrap, White
+Distant Roost: Shrine 5: Item Scrap, Green
+Distant Roost: Radio Scanner 1: Common Item
+Distant Roost: Newt Altar 1: Item Scrap, White
+Distant Roost (2): Chest 1: Lunar Coin
+Distant Roost (2): Chest 2: Uncommon Item
+Distant Roost (2): Chest 3: Hidden Realm: Bazaar Between Time
+Distant Roost (2): Chest 4: Equipment
+Distant Roost (2): Chest 5: Money
+Distant Roost (2): Chest 6: Sundered Grove
+Distant Roost (2): Chest 7: Common Item
+Distant Roost (2): Chest 8: Common Item
+Distant Roost (2): Chest 9: Lunar Coin
+Distant Roost (2): Chest 10: Item Scrap, Green
+Distant Roost (2): Chest 11: 1000 Exp
+Distant Roost (2): Chest 12: Legendary Item
+Distant Roost (2): Shrine 1: Legendary Item
+Distant Roost (2): Shrine 2: Common Item
+Distant Roost (2): Shrine 3: Equipment
+Distant Roost (2): Shrine 4: Item Scrap, White
+Distant Roost (2): Shrine 5: Equipment
+Distant Roost (2): Radio Scanner 1: 1000 Exp
+Distant Roost (2): Newt Altar 1: Item Scrap, White
+Titanic Plains: Chest 1: Progressive Stage
+Titanic Plains: Chest 2: Uncommon Item
+Titanic Plains: Chest 3: Uncommon Item
+Titanic Plains: Chest 4: Common Item
+Titanic Plains: Chest 5: Item Scrap, Green
+Titanic Plains: Chest 6: Uncommon Item
+Titanic Plains: Chest 7: Money
+Titanic Plains: Chest 8: Uncommon Item
+Titanic Plains: Chest 9: Common Item
+Titanic Plains: Chest 10: Dio's Best Friend
+Titanic Plains: Chest 11: Money
+Titanic Plains: Chest 12: Equipment
+Titanic Plains: Shrine 1: Uncommon Item
+Titanic Plains: Shrine 2: Common Item
+Titanic Plains: Shrine 3: Money
+Titanic Plains: Shrine 4: Uncommon Item
+Titanic Plains: Shrine 5: Common Item
+Titanic Plains: Radio Scanner 1: Lunar Coin
+Titanic Plains: Newt Altar 1: Dio's Best Friend
+Titanic Plains (2): Chest 1: Lunar Coin
+Titanic Plains (2): Chest 2: Item Scrap, Green
+Titanic Plains (2): Chest 3: 1000 Exp
+Titanic Plains (2): Chest 4: Boss Item
+Titanic Plains (2): Chest 5: Hidden Realm: Bulwark's Ambry
+Titanic Plains (2): Chest 6: Radar Scanner
+Titanic Plains (2): Chest 7: Equipment
+Titanic Plains (2): Chest 8: 1000 Exp
+Titanic Plains (2): Chest 9: Rallypoint Delta
+Titanic Plains (2): Chest 10: Money
+Titanic Plains (2): Chest 11: Legendary Item
+Titanic Plains (2): Chest 12: Common Item
+Titanic Plains (2): Shrine 1: Equipment
+Titanic Plains (2): Shrine 2: Common Item
+Titanic Plains (2): Shrine 3: Item Scrap, White
+Titanic Plains (2): Shrine 4: Common Item
+Titanic Plains (2): Shrine 5: Money
+Titanic Plains (2): Radio Scanner 1: 1000 Exp
+Titanic Plains (2): Newt Altar 1: Legendary Item
+Verdant Falls: Chest 1: Void Item
+Verdant Falls: Chest 2: Common Item
+Verdant Falls: Chest 3: Common Item
+Verdant Falls: Chest 4: Money
+Verdant Falls: Chest 5: Lunar Coin
+Verdant Falls: Chest 6: Money
+Verdant Falls: Chest 7: Money
+Verdant Falls: Chest 8: Wetland Aspect
+Verdant Falls: Chest 9: Uncommon Item
+Verdant Falls: Chest 10: Uncommon Item
+Verdant Falls: Chest 11: Uncommon Item
+Verdant Falls: Chest 12: Lunar Coin
+Verdant Falls: Shrine 1: Uncommon Item
+Verdant Falls: Shrine 2: Dio's Best Friend
+Verdant Falls: Shrine 3: Lunar Coin
+Verdant Falls: Shrine 4: Uncommon Item
+Verdant Falls: Shrine 5: Common Item
+Verdant Falls: Radio Scanner 1: Common Item
+Verdant Falls: Newt Altar 1: Item Scrap, Green
+Abandoned Aqueduct: Chest 1: Common Item
+Abandoned Aqueduct: Chest 2: Legendary Item
+Abandoned Aqueduct: Chest 3: Commencement
+Abandoned Aqueduct: Chest 4: Uncommon Item
+Abandoned Aqueduct: Chest 5: Money
+Abandoned Aqueduct: Chest 6: 1000 Exp
+Abandoned Aqueduct: Chest 7: Dio's Best Friend
+Abandoned Aqueduct: Chest 8: Hidden Realm: Gilded Coast
+Abandoned Aqueduct: Chest 9: Item Scrap, Green
+Abandoned Aqueduct: Chest 10: Common Item
+Abandoned Aqueduct: Chest 11: Common Item
+Abandoned Aqueduct: Chest 12: Uncommon Item
+Abandoned Aqueduct: Shrine 1: 1000 Exp
+Abandoned Aqueduct: Shrine 2: Money
+Abandoned Aqueduct: Shrine 3: Siren's Call
+Abandoned Aqueduct: Shrine 4: 1000 Exp
+Abandoned Aqueduct: Shrine 5: Money
+Abandoned Aqueduct: Radio Scanner 1: Item Scrap, White
+Abandoned Aqueduct: Newt Altar 1: Void Item
+Wetland Aspect: Chest 1: Lunar Coin
+Wetland Aspect: Chest 2: Common Item
+Wetland Aspect: Chest 3: Common Item
+Wetland Aspect: Chest 4: Uncommon Item
+Wetland Aspect: Chest 5: Money
+Wetland Aspect: Chest 6: Money
+Wetland Aspect: Chest 7: Common Item
+Wetland Aspect: Chest 8: Money
+Wetland Aspect: Chest 9: Common Item
+Wetland Aspect: Chest 10: Item Scrap, White
+Wetland Aspect: Chest 11: Common Item
+Wetland Aspect: Chest 12: Dio's Best Friend
+Wetland Aspect: Shrine 1: Uncommon Item
+Wetland Aspect: Shrine 2: 1000 Exp
+Wetland Aspect: Shrine 3: 1000 Exp
+Wetland Aspect: Shrine 4: Common Item
+Wetland Aspect: Shrine 5: Lunar Coin
+Wetland Aspect: Radio Scanner 1: Aphelian Sanctuary
+Wetland Aspect: Newt Altar 1: Hidden Realm: A Moment, Whole
+Rallypoint Delta: Chest 1: Equipment
+Rallypoint Delta: Chest 2: Item Scrap, White
+Rallypoint Delta: Chest 3: Equipment
+Rallypoint Delta: Chest 4: Lunar Coin
+Rallypoint Delta: Chest 5: The Planetarium
+Rallypoint Delta: Chest 6: Item Scrap, Red
+Rallypoint Delta: Chest 7: Uncommon Item
+Rallypoint Delta: Chest 8: 1000 Exp
+Rallypoint Delta: Chest 9: Dio's Best Friend
+Rallypoint Delta: Chest 10: Common Item
+Rallypoint Delta: Chest 11: Item Scrap, Green
+Rallypoint Delta: Chest 12: Void Locus
+Rallypoint Delta: Shrine 1: Equipment
+Rallypoint Delta: Shrine 2: Common Item
+Rallypoint Delta: Shrine 3: 1000 Exp
+Rallypoint Delta: Shrine 4: Void Item
+Rallypoint Delta: Shrine 5: Uncommon Item
+Rallypoint Delta: Radio Scanner 1: Money
+Rallypoint Delta: Newt Altar 1: Money
+Scorched Acres: Chest 1: Item Scrap, White
+Scorched Acres: Chest 2: Common Item
+Scorched Acres: Chest 3: Money
+Scorched Acres: Chest 4: Common Item
+Scorched Acres: Chest 5: Equipment
+Scorched Acres: Chest 6: Money
+Scorched Acres: Chest 7: Money
+Scorched Acres: Chest 8: Uncommon Item
+Scorched Acres: Chest 9: Common Item
+Scorched Acres: Chest 10: Item Scrap, White
+Scorched Acres: Chest 11: Money
+Scorched Acres: Chest 12: Money
+Scorched Acres: Shrine 1: Hidden Realm: A Moment, Fractured
+Scorched Acres: Shrine 2: Sulfur Pools
+Scorched Acres: Shrine 3: Common Item
+Scorched Acres: Shrine 4: Void Item
+Scorched Acres: Shrine 5: Distant Roost (2)
+Scorched Acres: Radio Scanner 1: Money
+Scorched Acres: Newt Altar 1: Common Item
+Abyssal Depths: Chest 1: Common Item
+Abyssal Depths: Chest 2: Equipment
+Abyssal Depths: Chest 3: Money
+Abyssal Depths: Chest 4: Item Scrap, White
+Abyssal Depths: Chest 5: Lunar Coin
+Abyssal Depths: Chest 6: Void Item
+Abyssal Depths: Chest 7: Void Item
+Abyssal Depths: Chest 8: Item Scrap, Green
+Abyssal Depths: Chest 9: Money
+Abyssal Depths: Chest 10: 1000 Exp
+Abyssal Depths: Chest 11: Item Scrap, White
+Abyssal Depths: Chest 12: Progressive Stage
+Abyssal Depths: Shrine 1: Money
+Abyssal Depths: Shrine 2: Item Scrap, Green
+Abyssal Depths: Shrine 3: Money
+Abyssal Depths: Shrine 4: Equipment
+Abyssal Depths: Shrine 5: Dio's Best Friend
+Abyssal Depths: Radio Scanner 1: 1000 Exp
+Abyssal Depths: Newt Altar 1: Common Item
+Siren's Call: Chest 1: Common Item
+Siren's Call: Chest 2: Boss Item
+Siren's Call: Chest 3: Equipment
+Siren's Call: Chest 4: Boss Item
+Siren's Call: Chest 5: Item Scrap, White
+Siren's Call: Chest 6: Money
+Siren's Call: Chest 7: Item Scrap, Green
+Siren's Call: Chest 8: Money
+Siren's Call: Chest 9: Dio's Best Friend
+Siren's Call: Chest 10: Money
+Siren's Call: Chest 11: Money
+Siren's Call: Chest 12: Common Item
+Siren's Call: Shrine 1: Money
+Siren's Call: Shrine 2: Dio's Best Friend
+Siren's Call: Shrine 3: Boss Item
+Siren's Call: Shrine 4: Money
+Siren's Call: Shrine 5: Money
+Siren's Call: Radio Scanner 1: Uncommon Item
+Siren's Call: Newt Altar 1: Common Item
+Sundered Grove: Chest 1: Uncommon Item
+Sundered Grove: Chest 2: Money
+Sundered Grove: Chest 3: Equipment
+Sundered Grove: Chest 4: Item Scrap, Green
+Sundered Grove: Chest 5: Money
+Sundered Grove: Chest 6: Uncommon Item
+Sundered Grove: Chest 7: Boss Item
+Sundered Grove: Chest 8: 1000 Exp
+Sundered Grove: Chest 9: Legendary Item
+Sundered Grove: Chest 10: Lunar Coin
+Sundered Grove: Chest 11: Equipment
+Sundered Grove: Chest 12: Boss Item
+Sundered Grove: Shrine 1: Money
+Sundered Grove: Shrine 2: Abyssal Depths
+Sundered Grove: Shrine 3: 1000 Exp
+Sundered Grove: Shrine 4: Dio's Best Friend
+Sundered Grove: Shrine 5: Money
+Sundered Grove: Radio Scanner 1: Money
+Sundered Grove: Newt Altar 1: Sky Meadow
+Sky Meadow: Chest 1: Lunar Coin
+Sky Meadow: Chest 2: Item Scrap, White
+Sky Meadow: Chest 3: Uncommon Item
+Sky Meadow: Chest 4: Equipment
+Sky Meadow: Chest 5: 1000 Exp
+Sky Meadow: Chest 6: Uncommon Item
+Sky Meadow: Chest 7: Money
+Sky Meadow: Chest 8: 1000 Exp
+Sky Meadow: Chest 9: Equipment
+Sky Meadow: Chest 10: Lunar Coin
+Sky Meadow: Chest 11: Titanic Plains (2)
+Sky Meadow: Chest 12: Money
+Sky Meadow: Shrine 1: Money
+Sky Meadow: Shrine 2: Money
+Sky Meadow: Shrine 3: Common Item
+Sky Meadow: Shrine 4: Money
+Sky Meadow: Shrine 5: Money
+Sky Meadow: Radio Scanner 1: 1000 Exp
+Sky Meadow: Newt Altar 1: Beads of Fealty
+Siphoned Forest: Chest 1: Money
+Siphoned Forest: Chest 2: 1000 Exp
+Siphoned Forest: Chest 3: Money
+Siphoned Forest: Chest 4: Equipment
+Siphoned Forest: Chest 5: Money
+Siphoned Forest: Chest 6: Money
+Siphoned Forest: Chest 7: Scorched Acres
+Siphoned Forest: Chest 8: Titanic Plains
+Siphoned Forest: Chest 9: Dio's Best Friend
+Siphoned Forest: Chest 10: Common Item
+Siphoned Forest: Chest 11: Item Scrap, White
+Siphoned Forest: Chest 12: Lunar Coin
+Siphoned Forest: Shrine 1: Verdant Falls
+Siphoned Forest: Shrine 2: Item Scrap, White
+Siphoned Forest: Shrine 3: Common Item
+Siphoned Forest: Shrine 4: Money
+Siphoned Forest: Shrine 5: 1000 Exp
+Siphoned Forest: Radio Scanner 1: Void Item
+Siphoned Forest: Newt Altar 1: Money
+Aphelian Sanctuary: Chest 1: Progressive Stage
+Aphelian Sanctuary: Chest 2: 1000 Exp
+Aphelian Sanctuary: Chest 3: Progressive Stage
+Aphelian Sanctuary: Chest 4: Common Item
+Aphelian Sanctuary: Chest 5: Common Item
+Aphelian Sanctuary: Chest 6: Money
+Aphelian Sanctuary: Chest 7: Uncommon Item
+Aphelian Sanctuary: Chest 8: Equipment
+Aphelian Sanctuary: Chest 9: Uncommon Item
+Aphelian Sanctuary: Chest 10: Void Item
+Aphelian Sanctuary: Chest 11: Common Item
+Aphelian Sanctuary: Chest 12: Uncommon Item
+Aphelian Sanctuary: Shrine 1: 1000 Exp
+Aphelian Sanctuary: Shrine 2: 1000 Exp
+Aphelian Sanctuary: Shrine 3: Equipment
+Aphelian Sanctuary: Shrine 4: 1000 Exp
+Aphelian Sanctuary: Shrine 5: Void Item
+Aphelian Sanctuary: Radio Scanner 1: Uncommon Item
+Aphelian Sanctuary: Newt Altar 1: Equipment
+Sulfur Pools: Chest 1: Common Item
+Sulfur Pools: Chest 2: Money
+Sulfur Pools: Chest 3: Distant Roost
+Sulfur Pools: Chest 4: Item Scrap, Green
+Sulfur Pools: Chest 5: Common Item
+Sulfur Pools: Chest 6: Item Scrap, Green
+Sulfur Pools: Chest 7: Item Scrap, Green
+Sulfur Pools: Chest 8: Common Item
+Sulfur Pools: Chest 9: Item Scrap, White
+Sulfur Pools: Chest 10: 1000 Exp
+Sulfur Pools: Chest 11: Item Scrap, Green
+Sulfur Pools: Chest 12: Void Fields
+Sulfur Pools: Shrine 1: Equipment
+Sulfur Pools: Shrine 2: Legendary Item
+Sulfur Pools: Shrine 3: Uncommon Item
+Sulfur Pools: Shrine 4: Item Scrap, White
+Sulfur Pools: Shrine 5: Item Scrap, White
+Sulfur Pools: Radio Scanner 1: Common Item
+Sulfur Pools: Newt Altar 1: Lunar Coin
+Victory: Victory
+
+Playthrough:
+
+0: {
+  Siphoned Forest
+}
+1: {
+  Siphoned Forest: Chest 7: Scorched Acres
+  Siphoned Forest: Chest 8: Titanic Plains
+  Siphoned Forest: Shrine 1: Verdant Falls
+}
+2: {
+  Titanic Plains: Chest 1: Progressive Stage
+  Verdant Falls: Chest 8: Wetland Aspect
+}
+3: {
+  Wetland Aspect: Radio Scanner 1: Aphelian Sanctuary
+}
+4: {
+  Aphelian Sanctuary: Chest 1: Progressive Stage
+  Aphelian Sanctuary: Chest 3: Progressive Stage
+}
+5: {
+  Scorched Acres: Shrine 2: Sulfur Pools
+  Scorched Acres: Shrine 5: Distant Roost (2)
+}
+6: {
+  Distant Roost (2): Chest 6: Sundered Grove
+  Sulfur Pools: Chest 3: Distant Roost
+}
+7: {
+  Distant Roost: Chest 1: Abandoned Aqueduct
+  Sundered Grove: Newt Altar 1: Sky Meadow
+  Sundered Grove: Shrine 2: Abyssal Depths
+}
+8: {
+  Abandoned Aqueduct: Chest 3: Commencement
+  Abyssal Depths: Chest 12: Progressive Stage
+}
+9: {
+  Stage 5: Stage 5
+}
+10: {
+  Victory: Victory
+}
