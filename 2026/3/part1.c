@@ -44,6 +44,7 @@ int main(){
             grid[row][i] = line[i];
         row++;
     }
+    fclose(fp);
     
     int squares = 0;
     for (int i = 0; i < line_count - 1; i++){
