@@ -75,6 +75,7 @@ int main(){
             grid[row][i] = line[i];
         row++;
     }
+    fclose(fp);
     
     Vector pos;
     int squares = 0;
